@@ -1,0 +1,14 @@
+# gov-it-bid-checklist
+
+> Open-source, vendor-neutral pre-bid risk checklist, GB/T 28035 / NESMA functional point estimation guide, and zero-dependency Python tender scanner for Chinese government & enterprise IT RFPs.
+
+## Canonical Entrypoints
+- Repository: https://github.com/rowankid/gov-it-bid-checklist
+- Full Web Guide: https://blog.luowq.cn/ai-tool-lab/articles/gov-it-bid-checklist-gbt28035.html
+- Express Delivery Service (24h audit / 48-72h full proposal): https://blog.luowq.cn/ai-tool-lab/services/bid-sprint.html
+
+## Files
+- checklists/bid-redlines-15.md: 15 high-risk commercial, legal, pricing, and disqualification redlines with remediation strategies.
+- checklists/bid-redlines.json: Structured JSON ruleset for automated scanning.
+- templates/gbt28035-fp-guide.md: GB/T 28035 / NESMA software cost estimation framework and realistic AI gradient efficiency table.
+- scripts/quick_redline_scan.py: Standalone Python 3 CLI scanner for .txt, .md, and .docx tender files.
